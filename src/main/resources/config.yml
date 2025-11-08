@@ -1,0 +1,14 @@
+# Time to live of the corpses (in seconds, 0 disable it)
+corpse-ttl-seconds: 300
+
+# Spawning corpses on death
+spawn-on-death: true
+
+# Default pose for corpse (SLEEPING or SWIMMING)
+default-pose: SLEEPING
+
+# Hide the NPC nameplate (recommended)
+hide-nameplate: true
+
+# Default /clear radius (in blocks)
+default-clear-radius: 32
